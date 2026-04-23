@@ -1,0 +1,12 @@
+opencv-python
+deepface
+SpeechRecognition
+pyaudio
+pyttsx3
+google-generativeai
+openai
+psutil
+pyautogui
+Pillow
+python-dotenv
+tensorflow
